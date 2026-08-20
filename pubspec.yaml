@@ -1,0 +1,32 @@
+# /pubspec.yaml
+name: burush
+description: "A clean canvas for pure creativity."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flex_color_scheme: ^8.4.0
+  flutter_riverpod: ^3.4.2
+  path_provider: ^2.1.6
+  share_plus: ^13.3.0
+  gal: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: "^0.13.1" # Add this line
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon" # Generates the Android icon
+  ios: true                # Generates the iOS icon
+  image_path: "assets/icon/icon.png" # The path to your image
+  min_sdk_android: 21 # android min sdk min default
